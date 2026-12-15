@@ -107,6 +107,7 @@ The default daily rate is stored in the database (`settings` table) and changed 
 
 ## Project records
 
+- Planned work, highest priority first: `docs/BACKLOG.md`
 - Design decisions: `docs/adr/`
 - Changes by release: `CHANGELOG.md`
 - Commit messages follow [Conventional Commits](https://www.conventionalcommits.org/)
